@@ -1,3 +1,18 @@
+## Android frontends
+
+1. Open your frontend’s Android apps list and select **Oracles**. If the frontend asks for a package and activity when adding an app shortcut, use the values below.
+2. Choose the **Ages** or **Seasons** tab. On first launch, choose **Add ROM…** and select your copy of the game.
+3. Choose **Resume** to continue playing, or **Title screen** to start at the title screen.
+
+| App shortcut field | Release build | Side-by-side test build |
+|---|---|---|
+| Package | `org.oracles` | `org.oracles.test` |
+| Activity | `org.oracles.OraclesActivity` | `org.oracles.OraclesActivity` |
+
+The Android shortcut opens the Oracles game picker. Launching an individual ROM from its cover in Daijishō or ES-DE is currently unsupported. Passing a ROM path or adding the desktop `--game` option does not select a game on Android.
+
+## Desktop frontends
+
 To skip the main menu, for example to give each game its own entry in a frontend (ES-DE,
 LaunchBox, Playnite, RetroBat, Steam's non-Steam games...), start the app with `--game`:
 
@@ -35,4 +50,3 @@ More options:
   [Portable](https://github.com/kirby-letsgo/oracles-decomp/wiki/Saves-and-sync#portable-mode) mode does.
 
 On macOS, `open -a Oracles --args --game ages` works too, but only when Oracles isn't already open.
-Android has no command line, so the app always opens on its main menu there.
